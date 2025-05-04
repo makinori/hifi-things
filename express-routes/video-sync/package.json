@@ -3,7 +3,7 @@
 		"start": "node app.js"
 	},
 	"dependencies": {
-		"express": "^4.16.4",
+		"express": "^4.20.0",
 		"socket.io": "^2.2.0"
 	}
 }
